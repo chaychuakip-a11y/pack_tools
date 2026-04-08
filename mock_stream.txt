@@ -1,0 +1,3 @@
+utt001	WAV	<binary_audio_1>
+utt001	mlf_sy	今天天气不错
+utt002	WAV	<binary_audio_2>
